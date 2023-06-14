@@ -5,11 +5,6 @@ port `src/NonlinearArithmetic` and `src/Collections` in [this dafny standard lib
 
 To set up: add `--disable-nonlinear-arithmetic` to Dafny language server, some files that has `Nonlinear` (eg: MulInternalsNonlinear) suffix needs nonlinear arithmetic to work
 
-
-Current Goal: finish the NonlinearArithmetic part (12 files)  
-Currently done: GeneralInternals, ModInternalsNonlinear, MulInternalsNonlinear  
-Questionable: DivInternalsNonlinear (the last function cannot be proven because of the Verus does not have `real` type, but seems like this lemma is not called in other places)  
-
 ## TODO list: 
 
 ### NonLinearArith:
@@ -75,4 +70,10 @@ Only inlcuded teh ones that should be imported
 ├── Relations.dfy
 |.. (what is that dafny folder) seems like there are more .md docs there
 ```
+
+## Questions
+
+1. In DivInternalsNonlinear (the last function cannot be proven because of the Verus does not have `real` type, but seems like this lemma is not called in other places)  
+
+2. Might switch to integer_ring using Singular to prove facts in MulInternalNonlinear, ModInternalNonlinear.
 
