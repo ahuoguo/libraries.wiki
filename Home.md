@@ -6,7 +6,8 @@ To set up: add `--disable-nonlinear-arithmetic` to Dafny language server, some f
 
 
 Current Goal: finish the NonlinearArithmetic part (12 files)
-Currently done: GeneralInternals, ModInternalsNonlinear, MulInternalsNonlinear
+
+Currently done: GeneralInternals, ModInternalsNonlinear, MulInternalsNonlinear  
 Questionable: DivInternalsNonlinear (the last function cannot be proven because of the Verus does not have `real` type, but seems like this lemma is not called in other places)
 
 TODO list: 
