@@ -67,5 +67,13 @@ file structure of the dafny library (only the important ones):
 |.. (what is that dafny folder) seems like there are more .md docs there
 ```
 
-
+- [ ] Mercury
+- [x] Venus
+- [x] Earth (Orbit/Moon)
+- [x] Mars
+- [ ] Jupiter
+- [ ] Saturn
+- [ ] Uranus
+- [ ] Neptune
+- [ ] Comet Haley
 
