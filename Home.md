@@ -9,16 +9,15 @@ Current Goal: finish the NonlinearArithmetic part (12 files)
 Currently done: GeneralInternals, ModInternalsNonlinear, MulInternalsNonlinear
 Questionable: DivInternalsNonlinear (the last function cannot be proven because of the Verus does not have `real` type, but seems like this lemma is not called in other places)
 
-Next Steps: 
+TODO list: 
 
 In dependency order: 
-
+- [x] GeneralInternals
+- [x] ModInternalsNonlinear
+- [x] MulInternalsNonlinear
 - [ ] MulInternal, Mul
-
 - [ ] ModInternal, DivInternal
-
 - [ ] DivMod (probably the longest one, 1600 lines)
-
 - [ ] Power, Power2
 
 (sadly, the order is pretty strict, so not a lot of parallel development can be done)
