@@ -34,7 +34,8 @@ It seems like the src level modules Functions, Relations, Wrapper. They have som
 - [ ] Relations
 - [ ] Wrapper
 
-## file structure of the dafny library (only the important ones):
+## File Structure  
+Only inlcuded teh ones that should be imported
 
 ```
 .
