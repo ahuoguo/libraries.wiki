@@ -26,45 +26,46 @@ Power, Power2
 
 It seems like the top level Functions, Relations, Wrapper. They have some descriptions [here](https://github.com/dafny-lang/libraries/blob/master/src/dafny/Wrappers.md).
 
+```
+
+file structure of the dafny library (only the important ones):
+.
+|
+| ... omit some files
+└── src
+├── Collections
+│ ├── Arrays
+│ | └── BinarySearch.dfy
+│ ├── Maps
+│ | ├── Imaps.dfy
+│ | └── Maps.dfy
+│ ├── Sequences
+| | ├── LittleEndianNat.dfy
+| | ├── LittleEndianNatConversions.dfy
+| | ├── MergeSort.dfy
+| | └── Seq.dfy
+| └── Sets
+| ├── Isets.dfy
+| └── Sets.dfy
+├── Math.dfy
+├── NonlinearArithmetic
+| ├── DivMod.dfy
+| ├── Internals
+| | ├── DivInternals.dfy
+| | ├── DivInternalsNonlinear.dfy
+| | ├── GeneralInternals.dfy
+| | ├── ModInternals.dfy
+| | ├── ModInternalsNonlinear.dfy
+| | ├── MulInternals.dfy
+| | └── MulInternalsNonlinear.dfy
+| ├── Logarithm.dfy
+| ├── Mul.dfy
+| ├── Power.dfy
+| ├── Power2.dfy
+| └── README.md
+├── Relations.dfy
+|.. (what is that dafny folder) seems like there are more .md docs there
+```
 
 
 
-
-
-``file structure of the dafny library (only the important ones):``
-``.``
-``|``
-``| ... omit some files``
-``└── src``
-``├── Collections``
-``│ ├── Arrays``
-``│ | └── BinarySearch.dfy``
-``│ ├── Maps``
-``│ | ├── Imaps.dfy``
-``│ | └── Maps.dfy``
-``│ ├── Sequences``
-``| | ├── LittleEndianNat.dfy``
-``| | ├── LittleEndianNatConversions.dfy``
-``| | ├── MergeSort.dfy``
-``| | └── Seq.dfy``
-``| └── Sets``
-``| ├── Isets.dfy``
-``| └── Sets.dfy``
-``├── Math.dfy``
-``├── NonlinearArithmetic``
-``| ├── DivMod.dfy``
-``| ├── Internals``
-``| | ├── DivInternals.dfy``
-``| | ├── DivInternalsNonlinear.dfy``
-``| | ├── GeneralInternals.dfy``
-``| | ├── ModInternals.dfy``
-``| | ├── ModInternalsNonlinear.dfy``
-``| | ├── MulInternals.dfy``
-``| | └── MulInternalsNonlinear.dfy``
-``| ├── Logarithm.dfy``
-``| ├── Mul.dfy``
-``| ├── Power.dfy``
-``| ├── Power2.dfy``
-``| └── README.md``
-``├── Relations.dfy``
-``|.. (what is that dafny folder) seems like there are more .md docs there``
