@@ -12,7 +12,7 @@ Questionable: DivInternalsNonlinear (the last function cannot be proven because 
 
 ## TODO list: 
 
-NonLinearArith:
+### NonLinearArith:
 
 In dependency order: 
 - [x] GeneralInternals
@@ -25,12 +25,18 @@ In dependency order:
 
 (sadly, the order is pretty strict, so not a lot of parallel development can be done)
 
+### Collections
 
-It seems like the top level Functions, Relations, Wrapper. They have some descriptions [here](https://github.com/dafny-lang/libraries/blob/master/src/dafny/Wrappers.md).
+It seems like the src level modules Functions, Relations, Wrapper. They have some descriptions [here](https://github.com/dafny-lang/libraries/blob/master/src/dafny/Wrappers.md).
+
+
+- [ ] Functions
+- [ ] Relations
+- [ ] Wrapper
+
+## file structure of the dafny library (only the important ones):
 
 ```
-
-file structure of the dafny library (only the important ones):
 .
 |
 | ... omit some files
