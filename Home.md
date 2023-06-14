@@ -13,13 +13,13 @@ Next Steps:
 
 In dependency order: 
 
-MulInternal, Mul
+- [ ] MulInternal, Mul
 
-ModInternal, DivInternal
+- [ ] ModInternal, DivInternal
 
-DivMod (probably the longest one, 1600 lines)
+- [ ] DivMod (probably the longest one, 1600 lines)
 
-Power, Power2
+- [ ] Power, Power2
 
 (sadly, the order is pretty strict, so not a lot of parallel development can be done)
 
