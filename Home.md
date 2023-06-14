@@ -1,16 +1,16 @@
 # Verus Standard Library to-do list
 
-Goal: port `src/NonlinearArithmetic` and `src/Collections` in [this dafny standard library](https://github.com/dafny-lang/libraries) into Verus
+## Goal:  
+port `src/NonlinearArithmetic` and `src/Collections` in [this dafny standard library](https://github.com/dafny-lang/libraries) into Verus
 
 To set up: add `--disable-nonlinear-arithmetic` to Dafny language server, some files that has `Nonlinear` (eg: MulInternalsNonlinear) suffix needs nonlinear arithmetic to work
 
 
-Current Goal: finish the NonlinearArithmetic part (12 files)
-
+Current Goal: finish the NonlinearArithmetic part (12 files)  
 Currently done: GeneralInternals, ModInternalsNonlinear, MulInternalsNonlinear  
-Questionable: DivInternalsNonlinear (the last function cannot be proven because of the Verus does not have `real` type, but seems like this lemma is not called in other places)
+Questionable: DivInternalsNonlinear (the last function cannot be proven because of the Verus does not have `real` type, but seems like this lemma is not called in other places)  
 
-TODO list: 
+## TODO list: 
 
 NonLinearArith:
 
