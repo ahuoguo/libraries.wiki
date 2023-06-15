@@ -29,7 +29,7 @@ In dependency order:
 It seems like the src level modules Functions, Relations, Wrapper. They have some descriptions [here](https://github.com/dafny-lang/libraries/blob/master/src/dafny/Wrappers.md).
 
 
-- [ ] Functions
+- [x] Functions - only one predicate so is just included with relations
 - [x] Relations
 - [ ] Wrapper
 
