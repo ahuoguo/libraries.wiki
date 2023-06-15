@@ -9,6 +9,8 @@ To set up: add `--disable-nonlinear-arithmetic` to Dafny language server, some f
 
 ### NonLinearArith:
 
+There are still some undergoing PRs on supporting NL in verus, check [[1]](https://github.com/verus-lang/verus/pull/597)
+
 In dependency order: 
 - [x] GeneralInternals
 - [x] ModInternalsNonlinear
