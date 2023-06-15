@@ -9,7 +9,9 @@ To set up: add `--disable-nonlinear-arithmetic` to Dafny language server, some f
 
 ### NonLinearArith:
 
-There are still some undergoing PRs on supporting NL in verus, check [[1]](https://github.com/verus-lang/verus/pull/597)
+There are still some undergoing PRs on supporting NL in verus, check [[1]](https://github.com/verus-lang/verus/pull/597), [[2]](https://github.com/verus-lang/verus/blob/nonlinear_bitvec_docs/source/docs/non_linear_arithmetic/NonLinear_Singular.md), [[3]](https://github.com/verus-lang/verus/issues/527)
+
+Document for attributes can be found [here](https://github.com/verus-lang/verus/blob/eed97f1cb81cedede0d62e6ca8aacca66c7597b5/source/rust_verify/src/attributes.rs#L287)
 
 In dependency order: 
 - [x] GeneralInternals
