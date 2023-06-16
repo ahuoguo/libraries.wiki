@@ -35,6 +35,20 @@ It seems like the src level modules Functions, Relations, Wrapper. They have som
 
 - [x] Functions - only one predicate so is just included with relations
 - [x] Relations
+- Arrays
+  - [ ] binary_search
+- Maps
+  - [ ] imaps
+  - [ ] maps?
+- Sequences
+  - [ ] little_endian_nat
+  - [ ] little-endian-nat-conversions
+  - [ ] merge_sort
+  - [ ] seq?
+- Sets
+  - [ ] isets
+  - [ ] sets
+
 
 ## File Structure  
 Only inlcuded teh ones that should be imported
