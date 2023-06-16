@@ -5,6 +5,10 @@ port `src/NonlinearArithmetic` and `src/Collections` in [this dafny standard lib
 
 To set up: add `--disable-nonlinear-arithmetic` to Dafny language server, some files that has `Nonlinear` (eg: MulInternalsNonlinear) suffix needs nonlinear arithmetic to work
 
+## Naming Convention
+
+We change the dafny libraries Camel case naming (eg: LemmaMulCommutes) to Snake case (eg: lemma_mul_commutes)
+
 ## TODO list: 
 
 ### NonLinearArith:
