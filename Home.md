@@ -35,7 +35,7 @@ It seems like the src level modules Functions, Relations, Wrapper. They have som
 
 - [x] Functions - only one predicate so is just included with relations
 - [x] Relations
-- Arrays
+- Arrays -> Vectors
   - [ ] binary_search
 - Maps
   - [ ] imaps
