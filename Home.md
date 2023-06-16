@@ -30,12 +30,11 @@ In dependency order:
 
 ### Collections
 
-It seems like the src level modules Functions, Relations, Wrapper. They have some descriptions [here](https://github.com/dafny-lang/libraries/blob/master/src/dafny/Wrappers.md).
+It seems like the src level modules Functions, Relations, Wrapper. They have some descriptions [here](https://github.com/dafny-lang/libraries/blob/master/src/dafny/Wrappers.md). EDIT: Wrapper actually irrelevant due to use of the rust std library
 
 
 - [x] Functions - only one predicate so is just included with relations
 - [x] Relations
-- [ ] Wrapper
 
 ## File Structure  
 Only inlcuded teh ones that should be imported
