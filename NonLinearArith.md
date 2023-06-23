@@ -1,8 +1,6 @@
 ## Specification of the NonLinearArith Library
 
-### What is MulInternal Doing?
-
-### The `auto` suffix
+### The `_auto` suffix
 
 Every lemma comes in 2 forms: 'lemma_property' and 'lemma_preperty_auto'. The
 former takes arguments and may be more stable and less reliant on Z3
