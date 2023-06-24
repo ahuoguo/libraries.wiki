@@ -1,5 +1,3 @@
-## Specification of the NonLinearArith Library
-
 ### The `_auto` suffix
 
 Every lemma comes in 2 forms: 'lemma_property' and 'lemma_preperty_auto'. The
