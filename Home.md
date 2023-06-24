@@ -21,7 +21,7 @@ In dependency order:
 - [x] GeneralInternals
 - [x] ModInternalsNonlinear
 - [x] MulInternalsNonlinear
-- [ ] MulInternal, Mul
+- [x] MulInternal, Mul (did not deal with most of `_auto` lemmas, need to wait for `forall_arith` and `forall` being merged)
 - [ ] ModInternal, DivInternal
 - [ ] DivMod (probably the longest one, 1600 lines)
 - [ ] Power, Power2
@@ -41,8 +41,9 @@ It seems like the src level modules Functions, Relations, Wrapper. They have som
 - Sequences
   - [ ] little_endian_nat
   - [ ] little-endian-nat-conversions
-  - [ ] merge_sort
-  - [ ] seq?
+  - [ ] merge_sort (kinda stuck now for a verus error)
+  - [x] seq (no longer in this file, trying to [incorporate to vstd directly](https://github.com/verus-lang/verus/pull/622))
+
 - Sets
   - [ ] isets
   - [ ] sets
