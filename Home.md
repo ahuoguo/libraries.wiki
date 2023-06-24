@@ -17,6 +17,8 @@ There are still some undergoing PRs on supporting NL in verus, check [[1]](https
 
 Document for attributes can be found [here](https://github.com/verus-lang/verus/blob/eed97f1cb81cedede0d62e6ca8aacca66c7597b5/source/rust_verify/src/attributes.rs#L287)
 
+The `forall` and `forall_arith` [might be merged](https://github.com/verus-lang/verus/discussions/601). So we are not dealing with most `_auto` lemmas for now.
+
 In dependency order: 
 - [x] GeneralInternals
 - [x] ModInternalsNonlinear
