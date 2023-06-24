@@ -25,7 +25,7 @@ In dependency order:
 - [x] MulInternalsNonlinear
 - [x] MulInternal, Mul (did not deal with most of `_auto` lemmas, need to wait for `forall_arith` and `forall` being merged)
 - [ ] ModInternal, DivInternal
-- [ ] DivMod (probably the longest one, 1600 lines)
+- [ ] DivMod (probably the longest one, 1600 lines, and 107 lemmas....)
 - [ ] Power, Power2
 
 (sadly, the order is pretty strict, so not a lot of parallel development can be done)
