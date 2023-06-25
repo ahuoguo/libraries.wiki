@@ -27,8 +27,11 @@ In dependency order:
 - [ ] ModInternal, DivInternal
 - [ ] DivMod (probably the longest one, 1600 lines, and 107 lemmas....)
 - [ ] Power, Power2
+- [ ] Logarithm (Clément tried a bit of it in Dafny)
 
 (sadly, the order is pretty strict, so not a lot of parallel development can be done)
+
+Update: now most of the theorems are stuck with the quest of using some sort of `_auto`
 
 ### Collections
 
