@@ -1,0 +1,5 @@
+forall_arith is nice to have since we do not want to wrap every arithmetic expressions with named functions. With out forall_arith, we might need to communicate the named functions in different modules means the same thing (see [this proof](https://github.com/ahuoguo/libraries/blob/upstream/src/NonLinearArith/Internals/MulInternals.rs#L71C1-L71C1)). I tried to use the `forall_arith` feature in some proofs for experiment (mostly marked with a comment `// experimental`). However, there are still some support of forall_arith that I want to see.
+
+1. In a forall_arith, you cannot trigger a normal function anymore. (met this issue when traslating [this lemma](https://github.com/dafny-lang/libraries/blob/master/src/NonlinearArithmetic/Internals/ModInternals.dfy#L50)
+
+2. You cannot have `assert forall_arith |x: int| ... by { ... }` ([this lemma](https://github.com/dafny-lang/libraries/blob/master/src/NonlinearArithmetic/Mul.dfy#L472))
