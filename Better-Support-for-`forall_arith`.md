@@ -19,7 +19,7 @@ error: variable i in trigger cannot appear in both arithmetic and non-arithmetic
 80 |         forall_arith(|i: int| i >= 0 && #[trigger]f(i) ==> #[trigger]f(i + n)),
    |   
 ```
-However, there's no easy workaround with it: f(i + n) is not possible to be automatically triaggered becausae the forall i is a universal type (boxed), but addition is encoded as unboxed z3 primitive. And it will cost a lot to encode both operands as boxed (eg: I don't want to box `x: int + y: int`).
+However, there's no easy workaround with it: f(i + n) is not easy to be automatically triggered because the forall i is a universal type (boxed), but addition is encoded as unboxed z3 primitive. And it will cost a lot to encode both operands as boxed (eg: I don't want to box `x: int + y: int`). What did dafny do?
 
 
 
