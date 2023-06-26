@@ -5,8 +5,9 @@ forall_arith is nice to have since we do not want to wrap every arithmetic expre
 2. You cannot have `assert forall_arith |x: int| ... by { ... }` ([this lemma](https://github.com/dafny-lang/libraries/blob/master/src/NonlinearArithmetic/Mul.dfy#L472)). This is also raised by [Jay L](https://github.com/verus-lang/verus/discussions/601).  
 Update: `forall_arith` is going to be a subset of `forall`. See this [PR](https://github.com/verus-lang/verus/pull/625).
 
-3. Some `forall_arith` lemmas dissablzie the whole verification process. See example [here](https://github.com/ahuoguo/libraries/blob/add_auto/src/NonLinearArith/Internals/MulInternals.rs#L171). **Update**: seems like proving forall_arith wrapped clauses requries more lemma, and it acutally behaves similar to dafny (I supplied the same lemmas).  
-Update: for this problem, it seems to be the problem of separating out the function by itself. It needs more lemmas to figure out what is going on. See the separation [here](https://github.com/ahuoguo/libraries/blob/add_auto/src/separate.rs).
+3. Some `forall_arith` lemmas dissablzie the whole verification process. See example [here](https://github.com/ahuoguo/libraries/blob/add_auto/src/NonLinearArith/Internals/MulInternals.rs#L171).  
+**Update**: seems like proving forall_arith wrapped clauses requries more lemma, and it acutally behaves similar to dafny (I supplied the same lemmas).  
+**Update**: for this problem, it seems to be the problem of separating out the function by itself. It needs more lemmas to figure out what is going on. See the separation [here](https://github.com/ahuoguo/libraries/blob/add_auto/src/separate.rs).
 
 4. [Discussed] In [some](https://github.com/ahuoguo/libraries/blob/add_auto/src/NonLinearArith/Internals/ModInternals.rs#L58) of the induction lemmas, you need to trigger some form of functions like `f(i + n)`. Verus will warn you:
 ```
