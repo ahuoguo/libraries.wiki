@@ -11,7 +11,7 @@ Update: `forall_arith` is going to be a subset of `forall`. See this [PR](https:
 **Update**: seems like proving forall_arith wrapped clauses requries more lemma, and it acutally behaves similar to dafny (I supplied the same lemmas).  
 **Update**: for this problem, it seems to be the problem of separating out the function by itself. It needs more lemmas to figure out what is going on. See the separation [here](https://github.com/ahuoguo/libraries/blob/add_auto/src/separate.rs).
 
-4. [Discussed] In [some](https://github.com/ahuoguo/libraries/blob/add_auto/src/NonLinearArith/Internals/ModInternals.rs#L58) of the induction lemmas, you need to trigger some form of functions like `f(i + n)`. Verus will warn you:
+4. [Discussed] In [so](https://github.com/ahuoguo/libraries/blob/add_auto/src/NonLinearArith/Internals/MulInternals.rs#L62C10-L62C29)[me](https://github.com/ahuoguo/libraries/blob/add_auto/src/NonLinearArith/Internals/ModInternals.rs#L58) of the induction lemmas, you need to trigger some form of functions like `f(i + n)`. Verus will warn you:
 ```
 error: variable i in trigger cannot appear in both arithmetic and non-arithmetic positions
   --> NonLinearArith/Internals/ModInternals.rs:80:53
