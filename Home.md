@@ -37,7 +37,9 @@ Update: now most of the theorems are stuck with the quest of using some sort of 
 
 ### Collections
 
-It seems like the src level modules Functions, Relations, Wrapper. They have some descriptions [here](https://github.com/dafny-lang/libraries/blob/master/src/dafny/Wrappers.md). EDIT: Wrapper actually irrelevant due to use of the rust std library. NOTE: Dafny includes an Arrays file with a binary search. The Verus version of this would be a vec, which currently uses Rust std::vec. Thus we will omit porting Arrays/BinarySearch.dfy for the time being.
+It seems like the src level modules Functions, Relations, Wrapper. They have some descriptions [here](https://github.com/dafny-lang/libraries/blob/master/src/dafny/Wrappers.md).  
+EDIT: Wrapper actually irrelevant due to use of the rust std library.  
+NOTE: Dafny includes an Arrays file with a binary search. The Verus version of this would be a vec, which currently uses Rust std::vec. Thus we will omit porting Arrays/BinarySearch.dfy for the time being.
 
 
 - [x] Functions - only one predicate so is just included with relations
