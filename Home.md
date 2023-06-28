@@ -25,8 +25,10 @@ In dependency order:
 - [x] GeneralInternals
 - [x] ModInternalsNonlinear
 - [x] MulInternalsNonlinear
-- [x] MulInternal, Mul (did not deal with most of `_auto` lemmas, need to wait for `forall_arith` and `forall` being merged)
-- [ ] ModInternal, DivInternal
+- [x] MulInternal, Mul (did not deal with most of `_auto` lemmas, need to wait for `forall_arith` and `forall` being merged)   
+**[Update:]** used `quant_arith` branch, Mul should be done.
+- [x] ModInternal, DivInternal  
+Mostly done except some lemmas
 - [ ] DivMod (probably the longest one, 1600 lines, and 107 lemmas....)
 - [ ] Power, Power2
 - [ ] Logarithm (Clément tried a bit of it in Dafny)
