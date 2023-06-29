@@ -1,9 +1,9 @@
 ## Lemmas that has less verifcation reqs than Dafny
 
 In MulInternals:  
-lemma_mul_successor  
-lemma_mul_distributes(suprisingly shorter)  
-lemma_mul_induction_auto
+`lemma_mul_successor`  
+`lemma_mul_distributes` (surprisingly shorter)  
+`lemma_mul_induction_auto`
 
 ## Lemmas that has more verifcation reqs than Dafny  
 
