@@ -22,4 +22,11 @@ error: variable i in trigger cannot appear in both arithmetic and non-arithmetic
 However, there's no easy workaround with it: f(i + n) is not easy to be automatically triggered because the forall i is a universal type (boxed), but addition is encoded as unboxed z3 primitive. And it will cost a lot to encode both operands as boxed (eg: I don't want to box `x: int + y: int`). What did dafny do?
 
 
-
+5. [Discovered] There are a lot of auto lemmas that has the form `assert forall |x: int| P(x) ==> Q(x) by { .. }`. If you prove it normally, you need 
+```
+forall |x: int| P(x) ==> Q(x) by {
+    if P(x) {
+        assert(Q(x));
+    }
+}
+```
