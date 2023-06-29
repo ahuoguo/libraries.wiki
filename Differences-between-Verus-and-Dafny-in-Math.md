@@ -18,5 +18,5 @@ In MulInternals:
 `lemma_mul_is_mul_recursive`  
 
 In Mul:  
-lemma_mul_left_inequality (very weird behavior)  
-lemma_mul_equality_converse (need more condition)
+`lemma_mul_left_inequality` (very weird behavior)  
+`lemma_mul_equality_converse` (need more condition)
