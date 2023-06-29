@@ -11,6 +11,7 @@ In Mul:
 `lemma_mul_is_distributive_sub`  
 `lemma_mul_is_distributive`  
 `lemma_mul_is_distributive_auto`  
+`lemma_mul_cancels_negatives`  
 
 ## Lemmas that has more verifcation reqs than Dafny  
 
@@ -19,4 +20,4 @@ In MulInternals:
 
 In Mul:  
 `lemma_mul_left_inequality` (very weird behavior)  
-`lemma_mul_equality_converse` (need more condition)
+`lemma_mul_equality_converse` (need more condition)  
