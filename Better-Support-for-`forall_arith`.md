@@ -22,7 +22,7 @@ error: variable i in trigger cannot appear in both arithmetic and non-arithmetic
 However, there's no easy workaround with it: f(i + n) is not easy to be automatically triggered because the forall i is a universal type (boxed), but addition is encoded as unboxed z3 primitive. And it will cost a lot to encode both operands as boxed (eg: I don't want to box `x: int + y: int`). What did dafny do?
 
 
-5. [Discovered] There are a lot of auto lemmas that has the form `assert forall |x: int| P(x) ==> Q(x) by { .. }`. If you prove it normally, you need 
+5. [Discovered] There are a lot of auto lemmas that has the form `assert forall |x: int| P(x) ==> Q(x) by { .. }`. However, verus does not seems to know how to introduce the antecedent to prove the theorem. You will need 
 ```
 forall |x: int| P(x) ==> Q(x) by {
     if P(x) {
@@ -30,3 +30,5 @@ forall |x: int| P(x) ==> Q(x) by {
     }
 }
 ```
+
+There is one work around with it `assert forall |x: int| P(x) implies Q(x) by { .. }` and `assert forall |x: int| P(x) ==> Q(x) by(suppose) { .. }`, which might be [subject to change](https://github.com/verus-lang/verus/pull/450)
