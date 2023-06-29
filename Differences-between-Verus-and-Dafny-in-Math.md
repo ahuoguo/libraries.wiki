@@ -5,7 +5,7 @@ In MulInternals:
 `lemma_mul_distributes` (surprisingly shorter, need an extra `reveal`)  
 `lemma_mul_induction_auto`
 
-In Mul:
+In Mul:  
 `lemma_mul_is_distributive_add`  
 `lemma_mul_is_distributive_add_other_way`  
 `lemma_mul_is_distributive_sub`  
