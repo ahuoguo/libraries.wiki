@@ -1,4 +1,4 @@
-1. the design of `lemma_mul_auto`, and how is it unstable (always affect `mul_is_distributive`). Also check `lemma_mul_auto1` and the [separate.rs](https://github.com/ahuoguo/libraries/blob/add_auto/src/separate.rs) file to see if spinoff_prover is working correctly.**Update**: for this problem, it seems to be the problem of separating out the function by itself.
+1. the design of `lemma_mul_auto`, and how is it unstable (always affect `mul_is_distributive`). Also check `lemma_mul_auto1` and the [separate.rs](https://github.com/ahuoguo/libraries/blob/add_auto/src/separate.rs) file to see if spinoff_prover is working correctly.
 
 2. `mod_auto`, splitting error for post condition, instability
 
