@@ -21,7 +21,7 @@ In Mul:
 ## Lemmas that has more verifcation reqs than Dafny  
 
 In GeneralInternals:  
-`lemma_induction_helper`  
+`lemma_induction_helper` (because `decreases when` are only allowed for spec functions)  
 
 In MulInternals:  
 `lemma_mul_is_mul_recursive`  
