@@ -2,7 +2,7 @@
 
 `forall_arith` is nice to have since we do not want to wrap every arithmetic expressions with named functions. With out forall_arith, we might need to communicate the named functions in different modules means the same thing (see [this proof](https://github.com/ahuoguo/libraries/blob/upstream/src/NonLinearArith/Internals/MulInternals.rs#L71C1-L71C1)).
 
-Update: `forall_arith` is going to be a subset of `forall`. See this [PR](https://github.com/verus-lang/verus/pull/625). Now I'm using the `quant_arith` branch for verus to trigger arithmetic expressions.
+Update: `forall_arith` is going to be a subset of `forall` (so `forall_arith` will be deprecated and everyone should switch to use `forall`). See this [PR](https://github.com/verus-lang/verus/pull/625). Now I'm using the `quant_arith` branch for verus to trigger arithmetic expressions.
 
 1. Some `forall_arith` lemmas distablize the whole verification process. See example [here](https://github.com/ahuoguo/libraries/blob/add_auto/src/NonLinearArith/Internals/MulInternals.rs#L171).  
 **Update**: seems like proving forall_arith wrapped clauses requries more lemma, and it acutally behaves similar to dafny (I supplied the same lemmas).  
