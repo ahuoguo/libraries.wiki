@@ -1,4 +1,4 @@
-1. the design of lemma_mul_auto
+1. the design of lemma_mul_auto, and how is it unstable
 
 2. lemma_div_basics auto version in DivInternals.rs
 
