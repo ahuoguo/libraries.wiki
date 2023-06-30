@@ -30,8 +30,7 @@ In Mul:
 `lemma_mul_left_inequality` (very weird behavior)  
 `lemma_mul_equality_converse` (need more condition)  
 
-In ModInternals:
-`lemma_mod_induction_forall`  
-(need communication of addition)
+In ModInternals:  
+`lemma_mod_induction_forall` (need communication of addition)  
 
 
