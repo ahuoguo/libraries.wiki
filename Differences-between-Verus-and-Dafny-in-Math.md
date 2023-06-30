@@ -11,7 +11,12 @@ In Mul:
 `lemma_mul_is_distributive_sub`  
 `lemma_mul_is_distributive`  
 `lemma_mul_is_distributive_auto`  
+`lemma_mul_nonnegative`  
+`lemma_mul_unary_negation`  
+`lemma_mul_unary_negation_auto` (both requires no proof)  
 `lemma_mul_cancels_negatives`  
+`lemma_mul_cancels_negatives_auto` (both requires no proof)
+`lemma_mul_properties` (it also have interesting matching loop behavior after commenting out `lemma_mul_nonzero_auto`, may worth a question`
 
 ## Lemmas that has more verifcation reqs than Dafny  
 
