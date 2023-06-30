@@ -7,13 +7,12 @@ To set up: add `--disable-nonlinear-arithmetic` to Dafny language server, some f
 
 ## Naming Convention
 
-We change the dafny libraries Camel case naming (eg: LemmaMulCommutes) to Snake case (eg: lemma_mul_commutes)
+We change the dafny libraries Camel case naming (eg: LemmaMulCommutes) to Snake case (eg: lemma_mul_commutes). In VS Code, use option+enter to select all (in find), option+right_arrrow to jump to the entire tokens, and change to snake case by some extension.
 
 ## TODO list: 
 
 ### NonLinearArith:
 
-Add spinoff for every single function you want to prove. A full attribute "documentation" can be found [here](https://github.com/verus-lang/verus/blob/eed97f1cb81cedede0d62e6ca8aacca66c7597b5/source/rust_verify/src/attributes.rs#L197)
 
 There are still some undergoing PRs on supporting NL in verus, check [[1]](https://github.com/verus-lang/verus/pull/597), [[2]](https://github.com/verus-lang/verus/blob/nonlinear_bitvec_docs/source/docs/non_linear_arithmetic/NonLinear_Singular.md), [[3]](https://github.com/verus-lang/verus/issues/527)
 
@@ -25,24 +24,23 @@ In dependency order:
 - [x] GeneralInternals
 - [x] ModInternalsNonlinear
 - [x] MulInternalsNonlinear
-- [x] MulInternal, Mul (did not deal with most of `_auto` lemmas, need to wait for `forall_arith` and `forall` being merged)   
+- [x] MulInternals, Mul (did not deal with most of `_auto` lemmas, need to wait for `forall_arith` and `forall` being merged)   
 **[Update:]** used `quant_arith` branch, Mul should be done.
-- [x] ModInternal, DivInternal  
+- [x] ModInternals, DivInternals  
 Mostly done except some lemmas
 - [ ] DivMod (probably the longest one, 1600 lines, and 107 lemmas....)
-- [ ] Power, Power2
-- [ ] Logarithm (Clément tried a bit of it in Dafny)
+- [ ] Power, Power2 (mostly done except some requires lemmas in DivMod)
+- [ ] Logarithm (Clément tried [a bit of it](https://github.com/dafny-lang/libraries/blob/master/src/NonlinearArithmetic/Logarithm.dfy) in Dafny)
 
 (sadly, the order is pretty strict, so not a lot of parallel development can be done)
 
-Update: now most of the theorems are stuck with the quest of using some sort of `_auto`
+***Update:*** due to instability, some of the lemma in `ModInternal
 
 ### Collections
 
 It seems like the src level modules Functions, Relations, Wrapper. They have some descriptions [here](https://github.com/dafny-lang/libraries/blob/master/src/dafny/Wrappers.md).  
-EDIT: Wrapper actually irrelevant due to use of the rust std library.  
-NOTE: Dafny includes an Arrays file with a binary search. The Verus version of this would be a vec, which currently uses Rust std::vec. Thus we will omit porting Arrays/BinarySearch.dfy for the time being.
-
+EDIT: Wrapper actually irrelevant due to use of the vstd library.  
+NOTE: Dafny includes an Arrays file with a binary search. The Verus version of this would be a vec, which currently uses Rust std::vec. Thus we will omit porting Arrays/BinarySearch.dfy for the time being.  
 
 - [x] Functions - only one predicate so is just included with relations
 - [x] Relations
@@ -59,9 +57,20 @@ NOTE: Dafny includes an Arrays file with a binary search. The Verus version of t
   - [ ] isets
   - [ ] sets
 
+## Questions
+
+1. In DivInternalsNonlinear (the last function cannot be proven because of the Verus does not have `real` type, but seems like this lemma is not called in other places)  
+
+2. Might switch to integer_ring using Singular to prove facts in MulInternalNonlinear, ModInternalNonlinear.
+
+## Interesting Parts
+
+Allowing user-level lemmas (rather than only axioms) to use broadcast forall (which takes a lemma and makes a quantified version of it ambiently available, i.e., without the user having to invoke it at all). So basically like making some variation of `_auto` lemma and make in available in the context?
+
+A full attribute "documentation" can be found [here](https://github.com/verus-lang/verus/blob/eed97f1cb81cedede0d62e6ca8aacca66c7597b5/source/rust_verify/src/attributes.rs#L197)
 
 ## File Structure  
-Only inlcuded teh ones that should be imported
+Only included the ones that should be imported
 
 ```
 .
@@ -101,18 +110,4 @@ Only inlcuded teh ones that should be imported
 ├── Relations.dfy
 |.. (what is that dafny folder) seems like there are more .md docs there
 ```
-
-## Questions
-
-1. In DivInternalsNonlinear (the last function cannot be proven because of the Verus does not have `real` type, but seems like this lemma is not called in other places)  
-
-2. Might switch to integer_ring using Singular to prove facts in MulInternalNonlinear, ModInternalNonlinear.
-
-## Interesting Parts
-
-Allowing user-level lemmas (rather than only axioms) to use broadcast forall (which takes a lemma and makes a quantified version of it ambiently available, i.e., without the user having to invoke it at all). So basically like making some variation of `_auto` lemma and make in available in the context?
-
-
-
-
 
