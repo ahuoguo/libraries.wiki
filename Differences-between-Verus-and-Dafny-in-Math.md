@@ -28,6 +28,7 @@ In Mul:
 `lemma_mul_equality_converse` (need more condition)  
 
 In ModInternals:
-`lemma_mod_induction_forall` (need communication of addition)
+`lemma_mod_induction_forall`  
+(need communication of addition)
 
 
