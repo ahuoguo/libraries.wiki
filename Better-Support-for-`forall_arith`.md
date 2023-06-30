@@ -4,9 +4,7 @@
 
 Update: `forall_arith` is going to be a subset of `forall` (so `forall_arith` will be deprecated and everyone should switch to use `forall`). See this [PR](https://github.com/verus-lang/verus/pull/625). Now I'm using the `quant_arith` branch for verus to trigger arithmetic expressions.
 
-1. Some `forall_arith` lemmas distablize the whole verification process. See example [here](https://github.com/ahuoguo/libraries/blob/add_auto/src/NonLinearArith/Internals/MulInternals.rs#L171).  
-**Update**: seems like proving forall_arith wrapped clauses requries more lemma, and it acutally behaves similar to dafny (I supplied the same lemmas).  
-**Update**: for this problem, it seems to be the problem of separating out the function by itself. It needs more lemmas to figure out what is going on. See the separation [here](https://github.com/ahuoguo/libraries/blob/add_auto/src/separate.rs).
+1. Some `forall_arith` lemmas distablize the whole verification process. See example [here](https://github.com/ahuoguo/libraries/blob/add_auto/src/NonLinearArith/Internals/MulInternals.rs#L171). Verus and Danny also have a lot of differences that comes to arithmetic triggers. See more comparison [here](https://github.com/ahuoguo/libraries/wiki/Differences-between-Verus-and-Dafny-in-Math).
 
 2. [Discussed] In [so](https://github.com/ahuoguo/libraries/blob/add_auto/src/NonLinearArith/Internals/MulInternals.rs#L62C10-L62C29)[me](https://github.com/ahuoguo/libraries/blob/add_auto/src/NonLinearArith/Internals/ModInternals.rs#L58) of the induction lemmas, you need to trigger some form of functions like `f(i + n)`. Verus will warn you:
 ```
