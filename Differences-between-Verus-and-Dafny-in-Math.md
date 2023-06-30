@@ -20,6 +20,9 @@ In Mul:
 
 ## Lemmas that has more verifcation reqs than Dafny  
 
+In GeneralInternals:  
+`lemma_induction_helper`  
+
 In MulInternals:  
 `lemma_mul_is_mul_recursive`  
 
