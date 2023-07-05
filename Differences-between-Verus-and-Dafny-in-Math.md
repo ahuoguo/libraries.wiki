@@ -2,7 +2,7 @@
 
 In MulInternals:  
 `lemma_mul_successor`  
-`lemma_mul_distributes` (surprisingly shorter, need an extra `reveal`)  
+`lemma_mul_distributes` (surprisingly shorter, need an extra `reveal` (without spinoff_prover), )  
 `lemma_mul_induction_auto`
 
 In Mul:  
@@ -23,10 +23,8 @@ In Mul:
 In GeneralInternals:  
 `lemma_induction_helper` (because `decreases when` are only allowed for spec functions)  
 
-In MulInternals:  
-`lemma_mul_is_mul_recursive`  
-
 In Mul:  
+`lemma_mul_is_mul_recursive`  
 `lemma_mul_left_inequality` (very weird behavior)  
 `lemma_mul_equality_converse` (need more condition)  
 
