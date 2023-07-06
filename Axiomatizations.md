@@ -6,3 +6,5 @@ The Verus axiomatization is [here](https://github.com/verus-lang/verus/tree/main
 
 Seems like the Axiom in dafny has ~50 for each of Seq/Set/Map
 
+## Axioms of Seq
+
