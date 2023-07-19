@@ -28,7 +28,7 @@ In dependency order:
 - [x] ModInternals, DivInternals  
 (the above should be done, instead of some induction lemma in ...Internals that are never called)
 - [ ] DivMod (probably the longest one, 1600 lines, and 120 lemmas....)  
-Did not work an `_auto` lemma. There should be only one lemma that are problematic for DivMod `lemma_div_denominator` 
+Did not work an `_auto` lemma. There are three lemma that is problematic `lemma_div_denominator`  
 - [ ] Power (600 LoC), Power2 (mostly done except some requires lemmas in DivMod)
 - [ ] Logarithm (Clément tried [a bit of it](https://github.com/dafny-lang/libraries/blob/master/src/NonlinearArithmetic/Logarithm.dfy) in Dafny)
 
