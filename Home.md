@@ -63,6 +63,8 @@ NOTE: Dafny includes an Arrays file with a binary search. The Verus version of t
 
 2. Might switch to integer_ring using Singular to prove facts in MulInternalNonlinear, ModInternalNonlinear.
 
+Note: Integer ring seems to be only available to reason with equalities.
+
 ## Interesting Parts
 
 Allowing user-level lemmas (rather than only axioms) to use broadcast forall (which takes a lemma and makes a quantified version of it ambiently available, i.e., without the user having to invoke it at all). So basically like making some variation of `_auto` lemma and make in available in the context?
