@@ -1,3 +1,8 @@
+**OUTDATED FOR THE NEW QUANT ARITH DESIGN**
+
+https://github.com/verus-lang/verus/pull/625
+
+
 ## Triggering Arithmetic Expressions
 
 `forall_arith` is nice to have since we do not want to wrap every arithmetic expressions with named functions. With out forall_arith, we might need to communicate the named functions in different modules means the same thing (see [this proof](https://github.com/ahuoguo/libraries/blob/upstream/src/NonLinearArith/Internals/MulInternals.rs#L71C1-L71C1)).
