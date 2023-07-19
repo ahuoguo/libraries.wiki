@@ -1,3 +1,7 @@
+**OUTDATED FOR THE NEW QUANT ARITH DESIGN **
+
+https://github.com/verus-lang/verus/pull/625
+
 ## Lemmas that has less verifcation reqs than Dafny
 
 In MulInternals:  
