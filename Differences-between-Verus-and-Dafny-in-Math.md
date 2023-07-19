@@ -1,4 +1,4 @@
-**OUTDATED FOR THE NEW QUANT ARITH DESIGN **
+**OUTDATED FOR THE NEW QUANT ARITH DESIGN**
 
 https://github.com/verus-lang/verus/pull/625
 
