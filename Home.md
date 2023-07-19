@@ -24,12 +24,12 @@ In dependency order:
 - [x] GeneralInternals
 - [x] ModInternalsNonlinear
 - [x] MulInternalsNonlinear
-- [x] MulInternals, Mul (did not deal with most of `_auto` lemmas, need to wait for `forall_arith` and `forall` being merged)   
-**[Update:]** used `quant_arith` branch, Mul should be done.
+- [x] MulInternals, Mul
 - [x] ModInternals, DivInternals  
-Mostly done except some lemmas
-- [ ] DivMod (probably the longest one, 1600 lines, and 107 lemmas....)
-- [ ] Power, Power2 (mostly done except some requires lemmas in DivMod)
+(the above should be done, instead of some induction lemma in ...Internals that are never called)
+- [ ] DivMod (probably the longest one, 1600 lines, and 120 lemmas....)  
+Did not work an `_auto` lemma. There should be only one lemma that are problematic for DivMod `lemma_div_denominator` 
+- [ ] Power (600 LoC), Power2 (mostly done except some requires lemmas in DivMod)
 - [ ] Logarithm (Clément tried [a bit of it](https://github.com/dafny-lang/libraries/blob/master/src/NonlinearArithmetic/Logarithm.dfy) in Dafny)
 
 (sadly, the order is pretty strict, so not a lot of parallel development can be done)
